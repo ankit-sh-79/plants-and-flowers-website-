@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>secret markets - Checkout</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:wght@300;400;600;700&family=Space+Grotesk:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="grain"></div>
+    <header class="nav">
+      <div class="brand">
+        <span class="brand-mark">S</span>
+        <div>
+          <p class="brand-title">secret markets</p>
+          <p class="brand-subtitle">indoor and outdoor plants</p>
+        </div>
+      </div>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="blog.html">Blog</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="faq.html">FAQ</a>
+      </nav>
+      <div class="nav-meta">
+        <a class="pill" href="wishlist.html">Wishlist <span data-wishlist-count>0</span></a>
+        <a class="pill" href="cart.html">Cart <span data-cart-count>0</span></a>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div>
+          <p class="eyebrow">Checkout</p>
+          <h1>Secure your delivery</h1>
+          <p>Complete the form to place your order.</p>
+        </div>
+        <div class="page-card">
+          <p class="badge">Secure</p>
+          <p>All orders are processed securely.</p>
+          <a class="ghost" href="cart.html">Back to cart</a>
+        </div>
+      </section>
+
+      <section class="detail-layout">
+        <div class="page-card">
+          <h2>Shipping details</h2>
+          <form data-checkout-form>
+            <div class="form-grid">
+              <input class="input" type="text" placeholder="Full name" required />
+              <input class="input" type="email" placeholder="Email" required />
+              <input class="input" type="text" placeholder="Phone" required />
+              <input class="input" type="text" placeholder="City" required />
+              <input class="input" type="text" placeholder="Street address" required />
+              <input class="input" type="text" placeholder="Zip code" required />
+            </div>
+            <textarea
+              class="textarea"
+              placeholder="Delivery notes"
+            ></textarea>
+            <div class="form-actions">
+              <button class="primary" type="submit">Place order</button>
+              <a class="ghost" href="order-success.html">Skip to success</a>
+            </div>
+            <div class="notice" data-checkout-message>
+              Fill in all required fields to place your order.
+            </div>
+          </form>
+        </div>
+        <div class="page-card">
+          <h3>Order summary</h3>
+          <p>We will email your receipt after checkout.</p>
+          <div class="notice">Delivery in 24-48 hours.</div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div>
+        <p class="brand-title">secret market</p>
+        <p class="muted">Plants and flowers delivered with care.</p>
+      </div>
+      <div class="footer-links">
+        <div>
+          <p class="footer-title">Shop</p>
+          <a href="products.html">Products</a>
+          <a href="cart.html">Cart</a>
+          <a href="checkout.html">Checkout</a>
+        </div>
+        <div>
+          <p class="footer-title">Visit</p>
+          <p>Kanker market</p>
+          <p>Mon-Sat, 9am-7pm</p>
+        </div>
+        <div>
+          <p class="footer-title">Connect</p>
+          <p>hello@secret.market</p>
+          <p>+91 6206939164</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

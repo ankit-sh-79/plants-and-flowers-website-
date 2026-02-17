@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>secret markets - Products</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:wght@300;400;600;700&family=Space+Grotesk:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="grain"></div>
+    <header class="nav">
+      <div class="brand">
+        <span class="brand-mark">S</span>
+        <div>
+          <p class="brand-title">secret markets</p>
+          <p class="brand-subtitle">indoor and outdoor plants</p>
+        </div>
+      </div>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="blog.html">Blog</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="faq.html">FAQ</a>
+      </nav>
+      <div class="nav-meta">
+        <a class="pill" href="wishlist.html">Wishlist <span data-wishlist-count>0</span></a>
+        <a class="pill" href="cart.html">Cart <span data-cart-count>0</span></a>
+      </div>
+    </header>
+
+    <main>
+      <section class="products-hero">
+        <div class="products-hero__copy">
+          <p class="eyebrow">Fresh picks</p>
+          <h1>Shop our plants, flowers, and care essentials</h1>
+          <p class="hero-lede">
+            Browse Snake Flower, Snake Plant, Peace Lily, and more. Add to cart
+            or buy instantly.
+          </p>
+          <div class="hero-actions">
+            <a class="primary" href="#products">Shop all products</a>
+            <a class="ghost" href="#bestsellers">View bestsellers</a>
+          </div>
+          <div class="hero-meta">
+            <div>
+              <span>40+</span>
+              <p>plants in stock</p>
+            </div>
+            <div>
+              <span>Same day</span>
+              <p>local delivery</p>
+            </div>
+            <div>
+              <span>Plant care</span>
+              <p>guides included</p>
+            </div>
+          </div>
+        </div>
+        <div class="products-hero__panel">
+          <div class="hero-card hero-card--alt">
+            <div class="hero-card__top">
+              <p>Featured today</p>
+              <h3>Snake Flower</h3>
+            </div>
+            <div class="hero-card__bottom">
+              <p>Low light friendly</p>
+              <span>$28</span>
+            </div>
+          </div>
+          <div class="products-orb"></div>
+          <div class="products-sprout"></div>
+        </div>
+      </section>
+
+      <section id="products" class="products-page">
+        <div class="section-head">
+          <h2>All products</h2>
+          <p>Handpicked indoor plants and fresh flowers for every room.</p>
+        </div>
+        <div class="filter-bar">
+          <input
+            class="input"
+            type="search"
+            placeholder="Search plants"
+            data-search
+          />
+          <select class="select" data-filter>
+            <option value="all">All categories</option>
+            <option value="indoor">Indoor</option>
+            <option value="flower">Flower</option>
+            <option value="low-light">Low light</option>
+            <option value="outdoor">Outdoor</option>
+          </select>
+          <select class="select" data-sort>
+            <option value="featured">Sort: Featured</option>
+            <option value="price">Sort: Price</option>
+            <option value="name">Sort: Name</option>
+          </select>
+        </div>
+        <div class="product-page-grid" data-product-grid>
+          <article
+            class="product-card"
+            data-product-card
+            data-title="Snake Flower"
+            data-category="low-light"
+            data-price="28"
+          >
+            <div class="product-photo" data-tone="sage"></div>
+            <div class="product-card__body">
+              <div>
+                <h3>Snake Flower</h3>
+                <p>Indoor, low light</p>
+              </div>
+              <span class="product-price">$28</span>
+            </div>
+            <div class="product-actions">
+              <button class="ghost" data-add-to-cart>add to cart</button>
+              <button class="primary" data-buy-now>buy now</button>
+            </div>
+            <button class="link product-wishlist" data-wishlist>wishlist</button>
+          </article>
+          <article
+            class="product-card"
+            data-product-card
+            data-title="Snake Plant"
+            data-category="indoor"
+            data-price="22"
+          >
+            <div class="product-photo" data-tone="sun"></div>
+            <div class="product-card__body">
+              <div>
+                <h3>Snake Plant</h3>
+                <p>Air-purifying plant</p>
+              </div>
+              <span class="product-price">$22</span>
+            </div>
+            <div class="product-actions">
+              <button class="ghost" data-add-to-cart>add to cart</button>
+              <button class="primary" data-buy-now>buy now</button>
+            </div>
+            <button class="link product-wishlist" data-wishlist>wishlist</button>
+          </article>
+          <article
+            class="product-card"
+            data-product-card
+            data-title="Peace Lily"
+            data-category="indoor"
+            data-price="24"
+          >
+            <div class="product-photo" data-tone="terra"></div>
+            <div class="product-card__body">
+              <div>
+                <h3>Peace Lily</h3>
+                <p>Bright, humid spaces</p>
+              </div>
+              <span class="product-price">$24</span>
+            </div>
+            <div class="product-actions">
+              <button class="ghost" data-add-to-cart>add to cart</button>
+              <button class="primary" data-buy-now>buy now</button>
+            </div>
+            <button class="link product-wishlist" data-wishlist>wishlist</button>
+          </article>
+          <article
+            class="product-card"
+            data-product-card
+            data-title="Rose Bouquet"
+            data-category="flower"
+            data-price="32"
+          >
+            <div class="product-photo" data-tone="plum"></div>
+            <div class="product-card__body">
+              <div>
+                <h3>Rose Bouquet</h3>
+                <p>Fresh cut flowers</p>
+              </div>
+              <span class="product-price">$32</span>
+            </div>
+            <div class="product-actions">
+              <button class="ghost" data-add-to-cart>add to cart</button>
+              <button class="primary" data-buy-now>buy now</button>
+            </div>
+            <button class="link product-wishlist" data-wishlist>wishlist</button>
+          </article>
+          <article
+            class="product-card"
+            data-product-card
+            data-title="Aloe Vera"
+            data-category="outdoor"
+            data-price="18"
+          >
+            <div class="product-photo" data-tone="leaf"></div>
+            <div class="product-card__body">
+              <div>
+                <h3>Aloe Vera</h3>
+                <p>Medicinal, easy care</p>
+              </div>
+              <span class="product-price">$18</span>
+            </div>
+            <div class="product-actions">
+              <button class="ghost" data-add-to-cart>add to cart</button>
+              <button class="primary" data-buy-now>buy now</button>
+            </div>
+            <button class="link product-wishlist" data-wishlist>wishlist</button>
+          </article>
+          <article
+            class="product-card"
+            data-product-card
+            data-title="Monstera"
+            data-category="indoor"
+            data-price="38"
+          >
+            <div class="product-photo" data-tone="clay"></div>
+            <div class="product-card__body">
+              <div>
+                <h3>Monstera</h3>
+                <p>Split-leaf statement</p>
+              </div>
+              <span class="product-price">$38</span>
+            </div>
+            <div class="product-actions">
+              <button class="ghost" data-add-to-cart>add to cart</button>
+              <button class="primary" data-buy-now>buy now</button>
+            </div>
+            <button class="link product-wishlist" data-wishlist>wishlist</button>
+          </article>
+          <article
+            class="product-card"
+            data-product-card
+            data-title="Jasmine Pot"
+            data-category="flower"
+            data-price="26"
+          >
+            <div class="product-photo" data-tone="mist"></div>
+            <div class="product-card__body">
+              <div>
+                <h3>Jasmine Pot</h3>
+                <p>Evening fragrance</p>
+              </div>
+              <span class="product-price">$26</span>
+            </div>
+            <div class="product-actions">
+              <button class="ghost" data-add-to-cart>add to cart</button>
+              <button class="primary" data-buy-now>buy now</button>
+            </div>
+            <button class="link product-wishlist" data-wishlist>wishlist</button>
+          </article>
+          <article
+            class="product-card"
+            data-product-card
+            data-title="Herb Starter Kit"
+            data-category="indoor"
+            data-price="20"
+          >
+            <div class="product-photo" data-tone="river"></div>
+            <div class="product-card__body">
+              <div>
+                <h3>Herb Starter Kit</h3>
+                <p>Mint, basil, parsley</p>
+              </div>
+              <span class="product-price">$20</span>
+            </div>
+            <div class="product-actions">
+              <button class="ghost" data-add-to-cart>add to cart</button>
+              <button class="primary" data-buy-now>buy now</button>
+            </div>
+            <button class="link product-wishlist" data-wishlist>wishlist</button>
+          </article>
+        </div>
+      </section>
+
+      <section id="bestsellers" class="spotlight">
+        <div class="section-head">
+          <h2>Bestsellers</h2>
+          <p>Community favorites that sell out every week.</p>
+        </div>
+        <div class="spotlight-grid">
+          <article>
+            <h3>Snake Flower Duo</h3>
+            <p>Two pots + ceramic planter</p>
+            <div class="spotlight-meta">
+              <span>$48</span>
+              <button class="link" data-buy-now>buy now</button>
+            </div>
+          </article>
+          <article>
+            <h3>Blooming Rose Crate</h3>
+            <p>10-stem bouquet + vase</p>
+            <div class="spotlight-meta">
+              <span>$42</span>
+              <button class="link" data-buy-now>buy now</button>
+            </div>
+          </article>
+          <article>
+            <h3>Aloe Care Kit</h3>
+            <p>Plant + soil + guide</p>
+            <div class="spotlight-meta">
+              <span>$34</span>
+              <button class="link" data-buy-now>buy now</button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="bundles" class="bundles">
+        <div class="bundle-card">
+          <h2>Weekend balcony set</h2>
+          <p>
+            Three easy-care plants, planter, and plant food with free delivery.
+          </p>
+          <button class="primary" data-buy-now>buy bundle</button>
+        </div>
+        <div class="bundle-list">
+          <div>
+            <h3>Flower of the month</h3>
+            <p>Curated bouquet every 30 days.</p>
+          </div>
+          <div>
+            <h3>Green desk pack</h3>
+            <p>Mini plants for office corners.</p>
+          </div>
+          <div>
+            <h3>Gift-ready kits</h3>
+            <p>Personal notes and same-day delivery.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="care-kits" class="care">
+        <div class="care-card">
+          <h2>Care kits & tools</h2>
+          <p>Fertilizers, pots, and maintenance tools for every plant.</p>
+          <button class="primary" data-buy-now>shop care kits</button>
+        </div>
+        <div class="care-list">
+          <div>
+            <h3>Plant food pack</h3>
+            <p>Balanced nutrients for healthy roots.</p>
+          </div>
+          <div>
+            <h3>Self-watering pots</h3>
+            <p>Ideal for travel days.</p>
+          </div>
+          <div>
+            <h3>Leaf shine wipes</h3>
+            <p>Keep foliage vibrant and clean.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="newsletter">
+        <div>
+          <p class="eyebrow">Stay in the loop</p>
+          <h2>Get weekly plant drops</h2>
+          <p>Fresh arrivals, care notes, and member-only discounts.</p>
+        </div>
+        <form data-newsletter-form>
+          <input class="input" type="email" placeholder="Email address" required />
+          <button class="primary" type="submit">Subscribe</button>
+          <span class="notice" data-newsletter-message>We will never spam you.</span>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div>
+        <p class="brand-title">secret market</p>
+        <p class="muted">Plants and flowers delivered with care.</p>
+      </div>
+      <div class="footer-links">
+        <div>
+          <p class="footer-title">Shop</p>
+          <a href="#products">Products</a>
+          <a href="#bestsellers">Bestsellers</a>
+          <a href="#care-kits">Care kits</a>
+        </div>
+        <div>
+          <p class="footer-title">Visit</p>
+          <p>Kanker market</p>
+          <p>Mon-Sat, 9am-7pm</p>
+        </div>
+        <div>
+          <p class="footer-title">Connect</p>
+          <p>hello@secret.market</p>
+          <p>+91 6206939164</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
